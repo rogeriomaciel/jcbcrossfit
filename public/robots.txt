@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jcbcrossfit.rogeriomaciel.com.br/sitemap.xml
